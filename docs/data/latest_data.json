@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-11-29T08:27:22.430084",
+  "last_updated": "2026-11-29T17:31:21.272419",
   "total_routes": 179,
-  "active_vehicles": 8,
+  "active_vehicles": 387,
   "status": "active",
   "routes_by_type": {},
   "active_alerts": [
@@ -260,7 +260,7 @@
     {
       "id": "1047601",
       "title": "",
-      "description": "To exit a Boston College, Cleveland Circle or Riverside-bound train, exit the train at Kenmore and proceed to the eastbound platform, then take an eastbound train to Copley and use Copley Elevator 976. To exit a Heath Street-bound train, exit the train at Prudential and proceed to the eastbound platform, then take an eastbound train to Copley and use Copley Elevator 976. To board, cross Boylston St and use Copley Elevator 976 to access the eastbound platform.  Take a eastbound train to Arlington, then proceed to the westbound platform and transfer to a westbound train.",
+      "description": "To exit a Boston College, Cleveland Circle or Riverside-bound train, exit the train at Kenmore and proceed to the eastbound platform, then take an eastbound train to Copley and use Copley Elevator 976. To exit a Heath Street-bound train, exit the train at Prudential and proceed to the eastbound platform, then take an eastbound train to Copley and use Copley Elevator 976. To board, cross Boylston St and use Copley Elevator 976 to access the eastbound platform. ",
       "severity": 3,
       "route_id": "unknown"
     },
@@ -346,13 +346,6 @@
       "title": "",
       "description": "There are accessible mini-high platforms at the western end of both the Track 1 and Track 2 sides. However, the existing pedestrian path between the two sides is long and includes steep slopes, especially on the Crest Road bridge over the tracks. Designs are underway to provide for a fully compliant pathway.",
       "severity": 1,
-      "route_id": "unknown"
-    },
-    {
-      "id": "1047992",
-      "title": "",
-      "description": null,
-      "severity": 3,
       "route_id": "unknown"
     },
     {
@@ -534,12 +527,802 @@
   "delays_by_route": {},
   "vehicle_positions": [
     {
-      "id": "G-10098",
+      "id": "y1274",
+      "route_id": "749",
+      "route_type": null,
+      "latitude": 42.35273,
+      "longitude": -71.06438,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y0771",
+      "route_id": "226",
+      "route_type": null,
+      "latitude": 42.172109,
+      "longitude": -70.954912,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y0836",
+      "route_id": "201",
+      "route_type": null,
+      "latitude": 42.289201,
+      "longitude": -71.055749,
+      "bearing": 343,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "G-10028",
       "route_id": "Green-E",
       "route_type": null,
-      "latitude": 42.37604,
-      "longitude": -71.08343,
-      "bearing": 145,
+      "latitude": 42.3454,
+      "longitude": -71.08181,
+      "bearing": 225,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y3120",
+      "route_id": "116",
+      "route_type": null,
+      "latitude": 42.37865,
+      "longitude": -71.0392,
+      "bearing": 180,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y3157",
+      "route_id": "69",
+      "route_type": null,
+      "latitude": 42.37194,
+      "longitude": -71.07743,
+      "bearing": 90,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "1836",
+      "route_id": "CR-Franklin",
+      "route_type": null,
+      "latitude": 42.305580139160156,
+      "longitude": -71.07632446289062,
+      "bearing": null,
+      "speed": 13.0,
+      "status": null
+    },
+    {
+      "id": "y1865",
+      "route_id": "23",
+      "route_type": null,
+      "latitude": 42.288077,
+      "longitude": -71.065594,
+      "bearing": 139,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "G-10126",
+      "route_id": "Green-D",
+      "route_type": null,
+      "latitude": 42.33127,
+      "longitude": -71.1266,
+      "bearing": 135,
+      "speed": 3.2,
+      "status": null
+    },
+    {
+      "id": "y3303",
+      "route_id": "455",
+      "route_type": null,
+      "latitude": 42.517534,
+      "longitude": -70.892988,
+      "bearing": 333,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1763",
+      "route_id": "22",
+      "route_type": null,
+      "latitude": 42.283978,
+      "longitude": -71.063702,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1254",
+      "route_id": "28",
+      "route_type": null,
+      "latitude": 42.325762,
+      "longitude": -71.083316,
+      "bearing": 349,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1278",
+      "route_id": "751",
+      "route_type": null,
+      "latitude": 42.352991,
+      "longitude": -71.056711,
+      "bearing": 281,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1629",
+      "route_id": "34E",
+      "route_type": null,
+      "latitude": 42.14473,
+      "longitude": -71.25456,
+      "bearing": 135,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1783",
+      "route_id": "44",
+      "route_type": null,
+      "latitude": 42.328651428222656,
+      "longitude": -71.08374786376953,
+      "bearing": 90,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y3127",
+      "route_id": "116",
+      "route_type": null,
+      "latitude": 42.40407,
+      "longitude": -71.0173,
+      "bearing": 45,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "O-548CEA0C",
+      "route_id": "Orange",
+      "route_type": null,
+      "latitude": 42.34086,
+      "longitude": -71.0841,
+      "bearing": 40,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1731",
+      "route_id": "8",
+      "route_type": null,
+      "latitude": 42.322698,
+      "longitude": -71.052249,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1690",
+      "route_id": "42",
+      "route_type": null,
+      "latitude": 42.30092,
+      "longitude": -71.11335,
+      "bearing": 270,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1773",
+      "route_id": "1",
+      "route_type": null,
+      "latitude": 42.351341,
+      "longitude": -71.089747,
+      "bearing": 163,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1849",
+      "route_id": "1",
+      "route_type": null,
+      "latitude": 42.33112,
+      "longitude": -71.0826,
+      "bearing": 45,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2093",
+      "route_id": "350",
+      "route_type": null,
+      "latitude": 42.491399,
+      "longitude": -71.223963,
+      "bearing": 10,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1859",
+      "route_id": "65",
+      "route_type": null,
+      "latitude": 42.342588,
+      "longitude": -71.140659,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "1855",
+      "route_id": "CR-Needham",
+      "route_type": null,
+      "latitude": 42.28664779663086,
+      "longitude": -71.1409912109375,
+      "bearing": null,
+      "speed": 16.5,
+      "status": null
+    },
+    {
+      "id": "y3140",
+      "route_id": "109",
+      "route_type": null,
+      "latitude": 42.43241,
+      "longitude": -71.02414,
+      "bearing": 0,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1843",
+      "route_id": "9",
+      "route_type": null,
+      "latitude": 42.335644,
+      "longitude": -71.034898,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1333",
+      "route_id": "741",
+      "route_type": null,
+      "latitude": 42.362483,
+      "longitude": -71.018867,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2114",
+      "route_id": "86",
+      "route_type": null,
+      "latitude": 42.37782,
+      "longitude": -71.12041,
+      "bearing": 90,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y3312",
+      "route_id": "116",
+      "route_type": null,
+      "latitude": 42.45589,
+      "longitude": -70.97391,
+      "bearing": 90,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2034",
+      "route_id": "111",
+      "route_type": null,
+      "latitude": 42.36245,
+      "longitude": -71.05713,
+      "bearing": 135,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1820",
+      "route_id": "60",
+      "route_type": null,
+      "latitude": 42.322381,
+      "longitude": -71.173373,
+      "bearing": 291,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y3341",
+      "route_id": "120",
+      "route_type": null,
+      "latitude": 42.387255,
+      "longitude": -71.004316,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1318",
+      "route_id": "743",
+      "route_type": null,
+      "latitude": 42.39668,
+      "longitude": -71.04057,
+      "bearing": 90,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y3336",
+      "route_id": "426",
+      "route_type": null,
+      "latitude": 42.462,
+      "longitude": -70.985635,
+      "bearing": 267,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1935",
+      "route_id": "77",
+      "route_type": null,
+      "latitude": 42.37279,
+      "longitude": -71.12246,
+      "bearing": 45,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1280",
+      "route_id": "749",
+      "route_type": null,
+      "latitude": 42.337417,
+      "longitude": -71.075913,
+      "bearing": 219,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1856",
+      "route_id": "66",
+      "route_type": null,
+      "latitude": 42.34884,
+      "longitude": -71.12962,
+      "bearing": 0,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "G-10048",
+      "route_id": "Green-E",
+      "route_type": null,
+      "latitude": 42.37116,
+      "longitude": -71.07613,
+      "bearing": 125,
+      "speed": 4.2,
+      "status": null
+    },
+    {
+      "id": "G-10101",
+      "route_id": "Green-B",
+      "route_type": null,
+      "latitude": 42.35018,
+      "longitude": -71.0771,
+      "bearing": 240,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1334",
+      "route_id": "741",
+      "route_type": null,
+      "latitude": 42.346923,
+      "longitude": -71.038516,
+      "bearing": 94,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1985",
+      "route_id": "96",
+      "route_type": null,
+      "latitude": 42.386519,
+      "longitude": -71.119696,
+      "bearing": 183,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2099",
+      "route_id": "137",
+      "route_type": null,
+      "latitude": 42.505232,
+      "longitude": -71.071521,
+      "bearing": 347,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y3106",
+      "route_id": "441",
+      "route_type": null,
+      "latitude": 42.481902,
+      "longitude": -70.902372,
+      "bearing": 225,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1316",
+      "route_id": "743",
+      "route_type": null,
+      "latitude": 42.38845,
+      "longitude": -71.02404,
+      "bearing": 0,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1914",
+      "route_id": "1",
+      "route_type": null,
+      "latitude": 42.3693733215332,
+      "longitude": -71.11100006103516,
+      "bearing": 313,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y0903",
+      "route_id": "24",
+      "route_type": null,
+      "latitude": 42.271288,
+      "longitude": -71.081453,
+      "bearing": 90,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "G-10008",
+      "route_id": "Green-E",
+      "route_type": null,
+      "latitude": 42.40839,
+      "longitude": -71.1173,
+      "bearing": 151,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "G-10017",
+      "route_id": "Green-D",
+      "route_type": null,
+      "latitude": 42.34791,
+      "longitude": -71.08631,
+      "bearing": 285,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y3155",
+      "route_id": "101",
+      "route_type": null,
+      "latitude": 42.38367,
+      "longitude": -71.07623,
+      "bearing": 180,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "G-10031",
+      "route_id": "Green-D",
+      "route_type": null,
+      "latitude": 42.33133,
+      "longitude": -71.12651,
+      "bearing": 270,
+      "speed": 5.1,
+      "status": null
+    },
+    {
+      "id": "y3156",
+      "route_id": "109",
+      "route_type": null,
+      "latitude": 42.38227,
+      "longitude": -71.07989,
+      "bearing": 90,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1265",
+      "route_id": "28",
+      "route_type": null,
+      "latitude": 42.304026,
+      "longitude": -71.085102,
+      "bearing": 194,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y0849",
+      "route_id": "28",
+      "route_type": null,
+      "latitude": 42.2670559,
+      "longitude": -71.0919094,
+      "bearing": 90,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y3141",
+      "route_id": "64",
+      "route_type": null,
+      "latitude": 42.35376,
+      "longitude": -71.13708,
+      "bearing": 225,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1631",
+      "route_id": "34",
+      "route_type": null,
+      "latitude": 42.258833,
+      "longitude": -71.159971,
+      "bearing": 61,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1810",
+      "route_id": "22",
+      "route_type": null,
+      "latitude": 42.30716,
+      "longitude": -71.08816,
+      "bearing": 315,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1892",
+      "route_id": "23",
+      "route_type": null,
+      "latitude": 42.3367,
+      "longitude": -71.08868,
+      "bearing": 225,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y0781",
+      "route_id": "238",
+      "route_type": null,
+      "latitude": 42.221474,
+      "longitude": -71.029702,
+      "bearing": 144,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1342",
+      "route_id": "741",
+      "route_type": null,
+      "latitude": 42.367273,
+      "longitude": -71.018043,
+      "bearing": 270,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1744",
+      "route_id": "22",
+      "route_type": null,
+      "latitude": 42.31979,
+      "longitude": -71.09822,
+      "bearing": 180,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1979",
+      "route_id": "110",
+      "route_type": null,
+      "latitude": 42.402951,
+      "longitude": -71.059881,
+      "bearing": 280,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y3129",
+      "route_id": "116",
+      "route_type": null,
+      "latitude": 42.385648,
+      "longitude": -71.039236,
+      "bearing": 359,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2092",
+      "route_id": "109",
+      "route_type": null,
+      "latitude": 42.410476,
+      "longitude": -71.052327,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1923",
+      "route_id": "66",
+      "route_type": null,
+      "latitude": 42.34103,
+      "longitude": -71.05799,
+      "bearing": 90,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "G-10099",
+      "route_id": "Green-D",
+      "route_type": null,
+      "latitude": 42.34588,
+      "longitude": -71.10331,
+      "bearing": 50,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1968",
+      "route_id": "134",
+      "route_type": null,
+      "latitude": 42.46898,
+      "longitude": -71.14857,
+      "bearing": 315,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1891",
+      "route_id": "57",
+      "route_type": null,
+      "latitude": 42.349,
+      "longitude": -71.09538,
+      "bearing": 90,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y3132",
+      "route_id": "71",
+      "route_type": null,
+      "latitude": 42.36554,
+      "longitude": -71.1856,
+      "bearing": 0,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1950",
+      "route_id": "89",
+      "route_type": null,
+      "latitude": 42.390754,
+      "longitude": -71.090714,
+      "bearing": 133,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y0796",
+      "route_id": "24",
+      "route_type": null,
+      "latitude": 42.260602,
+      "longitude": -71.115421,
+      "bearing": 233,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y3139",
+      "route_id": "105",
+      "route_type": null,
+      "latitude": 42.427007,
+      "longitude": -71.073672,
+      "bearing": 55,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1890",
+      "route_id": "15",
+      "route_type": null,
+      "latitude": 42.336879,
+      "longitude": -71.089551,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1687",
+      "route_id": "32",
+      "route_type": null,
+      "latitude": 42.273385,
+      "longitude": -71.120164,
+      "bearing": 184,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "R-548CDD2C",
+      "route_id": "Red",
+      "route_type": null,
+      "latitude": 42.23131,
+      "longitude": -71.00711,
+      "bearing": 180,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1640",
+      "route_id": "50",
+      "route_type": null,
+      "latitude": 42.254988,
+      "longitude": -71.124101,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1769",
+      "route_id": "9",
+      "route_type": null,
+      "latitude": 42.34433,
+      "longitude": -71.05759,
+      "bearing": 270,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "G-10113",
+      "route_id": "Green-E",
+      "route_type": null,
+      "latitude": 42.33794,
+      "longitude": -71.09488,
+      "bearing": 45,
+      "speed": 5.4,
+      "status": null
+    },
+    {
+      "id": "y2013",
+      "route_id": "83",
+      "route_type": null,
+      "latitude": 42.39399,
+      "longitude": -71.13815,
+      "bearing": 180,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1780",
+      "route_id": "66",
+      "route_type": null,
+      "latitude": 42.331898,
+      "longitude": -71.115234,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1728",
+      "route_id": "10",
+      "route_type": null,
+      "latitude": 42.33171,
+      "longitude": -71.05302,
+      "bearing": 225,
       "speed": null,
       "status": null
     },
@@ -547,49 +1330,2409 @@
       "id": "ynk339",
       "route_id": "Shuttle-Generic",
       "route_type": null,
-      "latitude": 42.338388,
-      "longitude": -71.044082,
+      "latitude": 42.353087,
+      "longitude": -71.063753,
       "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2104",
+      "route_id": "104",
+      "route_type": null,
+      "latitude": 42.410649,
+      "longitude": -71.052143,
+      "bearing": 61,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2030",
+      "route_id": "75",
+      "route_type": null,
+      "latitude": 42.37376,
+      "longitude": -71.11913,
+      "bearing": 225,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1997",
+      "route_id": "73",
+      "route_type": null,
+      "latitude": 42.38107,
+      "longitude": -71.17595,
+      "bearing": 90,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1788",
+      "route_id": "66",
+      "route_type": null,
+      "latitude": 42.345585,
+      "longitude": -71.127411,
+      "bearing": 142,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1250",
+      "route_id": "39",
+      "route_type": null,
+      "latitude": 42.318717,
+      "longitude": -71.112215,
+      "bearing": 205,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1990",
+      "route_id": "104",
+      "route_type": null,
+      "latitude": 42.377118,
+      "longitude": -71.026834,
+      "bearing": 41,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1292",
+      "route_id": "751",
+      "route_type": null,
+      "latitude": 42.35078,
+      "longitude": -71.06316,
+      "bearing": 0,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1279",
+      "route_id": "749",
+      "route_type": null,
+      "latitude": 42.33507,
+      "longitude": -71.07871,
+      "bearing": 45,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "1717",
+      "route_id": "CR-Newburyport",
+      "route_type": null,
+      "latitude": 42.563026428222656,
+      "longitude": -70.8665542602539,
+      "bearing": null,
+      "speed": 16.1,
+      "status": null
+    },
+    {
+      "id": "y1974",
+      "route_id": "104",
+      "route_type": null,
+      "latitude": 42.40393,
+      "longitude": -71.054881,
+      "bearing": 132,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2113",
+      "route_id": "73",
+      "route_type": null,
+      "latitude": 42.376212,
+      "longitude": -71.119231,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "B-548CECFF",
+      "route_id": "Blue",
+      "route_type": null,
+      "latitude": 42.38688,
+      "longitude": -71.00469,
+      "bearing": 55,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y0769",
+      "route_id": "Shuttle-Generic",
+      "route_type": null,
+      "latitude": 42.25893,
+      "longitude": -71.118314,
+      "bearing": 223,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1915",
+      "route_id": "9",
+      "route_type": null,
+      "latitude": 42.3482,
+      "longitude": -71.06935,
+      "bearing": 180,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2067",
+      "route_id": "69",
+      "route_type": null,
+      "latitude": 42.375057,
+      "longitude": -71.11226,
+      "bearing": 197,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y3351",
+      "route_id": "426",
+      "route_type": null,
+      "latitude": 42.43454,
+      "longitude": -71.02247,
+      "bearing": 45,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y0830",
+      "route_id": "211",
+      "route_type": null,
+      "latitude": 42.26362,
+      "longitude": -71.025398,
+      "bearing": 51,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1932",
+      "route_id": "104",
+      "route_type": null,
+      "latitude": 42.420248,
+      "longitude": -71.055131,
+      "bearing": 129,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "O-548CE8BE",
+      "route_id": "Orange",
+      "route_type": null,
+      "latitude": 42.30595,
+      "longitude": -71.11056,
+      "bearing": 210,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1775",
+      "route_id": "66",
+      "route_type": null,
+      "latitude": 42.349447,
+      "longitude": -71.130246,
+      "bearing": 326,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2011",
+      "route_id": "64",
+      "route_type": null,
+      "latitude": 42.36244,
+      "longitude": -71.08578,
+      "bearing": 270,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1605",
+      "route_id": "32",
+      "route_type": null,
+      "latitude": 42.272858,
+      "longitude": -71.120083,
+      "bearing": 6,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2014",
+      "route_id": "112",
+      "route_type": null,
+      "latitude": 42.39314,
+      "longitude": -71.034313,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "R-548CECF0",
+      "route_id": "Red",
+      "route_type": null,
+      "latitude": 42.28201,
+      "longitude": -71.06209,
+      "bearing": 330,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1324",
+      "route_id": "743",
+      "route_type": null,
+      "latitude": 42.352707,
+      "longitude": -71.05519,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1670",
+      "route_id": "21",
+      "route_type": null,
+      "latitude": 42.300602,
+      "longitude": -71.113132,
+      "bearing": 225,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "O-548CDFBD",
+      "route_id": "Orange",
+      "route_type": null,
+      "latitude": 42.35235,
+      "longitude": -71.06259,
+      "bearing": 5,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1735",
+      "route_id": "15",
+      "route_type": null,
+      "latitude": 42.299866,
+      "longitude": -71.062827,
+      "bearing": 63,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1845",
+      "route_id": "1",
+      "route_type": null,
+      "latitude": 42.34248,
+      "longitude": -71.08449,
+      "bearing": 315,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2106",
+      "route_id": "71",
+      "route_type": null,
+      "latitude": 42.37507,
+      "longitude": -71.14036,
+      "bearing": 270,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y3118",
+      "route_id": "455",
+      "route_type": null,
+      "latitude": 42.49853,
+      "longitude": -70.89518,
+      "bearing": 135,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y3316",
+      "route_id": "435",
+      "route_type": null,
+      "latitude": 42.55214,
+      "longitude": -70.93847,
+      "bearing": 180,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1970",
+      "route_id": "96",
+      "route_type": null,
+      "latitude": 42.41767,
+      "longitude": -71.10574,
+      "bearing": 315,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1956",
+      "route_id": "109",
+      "route_type": null,
+      "latitude": 42.415361,
+      "longitude": -71.048106,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "G-10045",
+      "route_id": "Green-B",
+      "route_type": null,
+      "latitude": 42.34894,
+      "longitude": -71.09527,
+      "bearing": 270,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y3304",
+      "route_id": "429",
+      "route_type": null,
+      "latitude": 42.490536,
+      "longitude": -71.018631,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2002",
+      "route_id": "110",
+      "route_type": null,
+      "latitude": 42.41034,
+      "longitude": -71.01191,
+      "bearing": 315,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1694",
+      "route_id": "36",
+      "route_type": null,
+      "latitude": 42.273939,
+      "longitude": -71.169692,
+      "bearing": 226,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1332",
+      "route_id": "741",
+      "route_type": null,
+      "latitude": 42.353566,
+      "longitude": -71.052669,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1796",
+      "route_id": "15",
+      "route_type": null,
+      "latitude": 42.30328,
+      "longitude": -71.07117,
+      "bearing": 315,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "1859",
+      "route_id": "CR-NewBedford",
+      "route_type": null,
+      "latitude": 41.964439392089844,
+      "longitude": -70.95315551757812,
+      "bearing": 339,
+      "speed": 18.8,
+      "status": null
+    },
+    {
+      "id": "y1673",
+      "route_id": "21",
+      "route_type": null,
+      "latitude": 42.280798,
+      "longitude": -71.084275,
+      "bearing": 287,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y3107",
+      "route_id": "116",
+      "route_type": null,
+      "latitude": 42.393663,
+      "longitude": -71.032522,
+      "bearing": 229,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y3335",
+      "route_id": "435",
+      "route_type": null,
+      "latitude": 42.46991,
+      "longitude": -70.95712,
+      "bearing": 135,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2079",
+      "route_id": "73",
+      "route_type": null,
+      "latitude": 42.38819,
+      "longitude": -71.07286,
+      "bearing": 90,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y0778",
+      "route_id": "230",
+      "route_type": null,
+      "latitude": 42.156286,
+      "longitude": -71.008629,
+      "bearing": 8,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y0884",
+      "route_id": "26",
+      "route_type": null,
+      "latitude": 42.2855286,
+      "longitude": -71.0643163,
+      "bearing": 0,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "R-548CDFBC",
+      "route_id": "Red",
+      "route_type": null,
+      "latitude": 42.28456,
+      "longitude": -71.06382,
+      "bearing": 150,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2004",
+      "route_id": "70",
+      "route_type": null,
+      "latitude": 42.36462,
+      "longitude": -71.17603,
+      "bearing": 90,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1869",
+      "route_id": "57",
+      "route_type": null,
+      "latitude": 42.350437,
+      "longitude": -71.171285,
+      "bearing": 295,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2054",
+      "route_id": "71",
+      "route_type": null,
+      "latitude": 42.37477,
+      "longitude": -71.13852,
+      "bearing": 90,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y3359",
+      "route_id": "450",
+      "route_type": null,
+      "latitude": 42.474195,
+      "longitude": -70.951778,
+      "bearing": 222,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "G-10107",
+      "route_id": "Green-C",
+      "route_type": null,
+      "latitude": 42.35551,
+      "longitude": -71.06316,
+      "bearing": 30,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y3116",
+      "route_id": "435",
+      "route_type": null,
+      "latitude": 42.477557,
+      "longitude": -70.956798,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2072",
+      "route_id": "87",
+      "route_type": null,
+      "latitude": 42.41384,
+      "longitude": -71.14897,
+      "bearing": 315,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "R-548CECFD",
+      "route_id": "Red",
+      "route_type": null,
+      "latitude": 42.35526,
+      "longitude": -71.06016,
+      "bearing": 310,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1635",
+      "route_id": "36",
+      "route_type": null,
+      "latitude": 42.291794,
+      "longitude": -71.122421,
+      "bearing": 218,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y3144",
+      "route_id": "86",
+      "route_type": null,
+      "latitude": 42.36166,
+      "longitude": -71.14492,
+      "bearing": 270,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1327",
+      "route_id": "743",
+      "route_type": null,
+      "latitude": 42.346497,
+      "longitude": -71.040696,
+      "bearing": 306,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "O-548CECEC",
+      "route_id": "Orange",
+      "route_type": null,
+      "latitude": 42.43773,
+      "longitude": -71.07093,
+      "bearing": 185,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1782",
+      "route_id": "23",
+      "route_type": null,
+      "latitude": 42.284607,
+      "longitude": -71.064257,
+      "bearing": 342,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1655",
+      "route_id": "34",
+      "route_type": null,
+      "latitude": 42.278787,
+      "longitude": -71.13645,
+      "bearing": 222,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y3326",
+      "route_id": "465",
+      "route_type": null,
+      "latitude": 42.550529,
+      "longitude": -70.946643,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1803",
+      "route_id": "66",
+      "route_type": null,
+      "latitude": 42.36181,
+      "longitude": -71.13033,
+      "bearing": 315,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1343",
+      "route_id": "741",
+      "route_type": null,
+      "latitude": 42.352482,
+      "longitude": -71.055401,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1966",
+      "route_id": "111",
+      "route_type": null,
+      "latitude": 42.402834,
+      "longitude": -71.03605,
+      "bearing": 5,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1969",
+      "route_id": "77",
+      "route_type": null,
+      "latitude": 42.390046,
+      "longitude": -71.120577,
+      "bearing": 323,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2053",
+      "route_id": "104",
+      "route_type": null,
+      "latitude": 42.423659,
+      "longitude": -71.063429,
+      "bearing": 312,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "G-10078",
+      "route_id": "Green-D",
+      "route_type": null,
+      "latitude": 42.37399,
+      "longitude": -71.08044,
+      "bearing": 305,
+      "speed": 4.5,
+      "status": null
+    },
+    {
+      "id": "1845",
+      "route_id": "CR-NewBedford",
+      "route_type": null,
+      "latitude": 42.16841125488281,
+      "longitude": -71.02281951904297,
+      "bearing": null,
+      "speed": 13.0,
+      "status": null
+    },
+    {
+      "id": "y1713",
+      "route_id": "16",
+      "route_type": null,
+      "latitude": 42.306454,
+      "longitude": -71.077224,
+      "bearing": 61,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y3133",
+      "route_id": "110",
+      "route_type": null,
+      "latitude": 42.41265,
+      "longitude": -70.99226,
+      "bearing": 0,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2118",
+      "route_id": "111",
+      "route_type": null,
+      "latitude": 42.366752,
+      "longitude": -71.058411,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y0828",
+      "route_id": "215",
+      "route_type": null,
+      "latitude": 42.28472,
+      "longitude": -71.064251,
+      "bearing": 337,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "R-548CE4CB",
+      "route_id": "Red",
+      "route_type": null,
+      "latitude": 42.22099,
+      "longitude": -71.00101,
+      "bearing": 330,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "ynk231",
+      "route_id": "Shuttle-Generic",
+      "route_type": null,
+      "latitude": 42.384522,
+      "longitude": -71.02229,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1938",
+      "route_id": "99",
+      "route_type": null,
+      "latitude": 42.40595,
+      "longitude": -71.06191,
+      "bearing": 180,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1267",
+      "route_id": "39",
+      "route_type": null,
+      "latitude": 42.34755,
+      "longitude": -71.0739,
+      "bearing": 270,
       "speed": null,
       "status": null
     },
     {
       "id": "y1848",
+      "route_id": "22",
+      "route_type": null,
+      "latitude": 42.309791,
+      "longitude": -71.091805,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1816",
       "route_id": "15",
       "route_type": null,
-      "latitude": 42.295282,
-      "longitude": -71.061653,
+      "latitude": 42.321685,
+      "longitude": -71.072382,
+      "bearing": 318,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "1820",
+      "route_id": "CR-Franklin",
+      "route_type": null,
+      "latitude": 42.22163772583008,
+      "longitude": -71.18341064453125,
+      "bearing": null,
+      "speed": 4.9,
+      "status": null
+    },
+    {
+      "id": "y1777",
+      "route_id": "57",
+      "route_type": null,
+      "latitude": 42.35343,
+      "longitude": -71.138082,
+      "bearing": 250,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "1844",
+      "route_id": "CR-Kingston",
+      "route_type": null,
+      "latitude": 42.14272689819336,
+      "longitude": -70.94573211669922,
+      "bearing": null,
+      "speed": 30.4,
+      "status": null
+    },
+    {
+      "id": "y2060",
+      "route_id": "73",
+      "route_type": null,
+      "latitude": 42.385761,
+      "longitude": -71.184221,
+      "bearing": 32,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y0834",
+      "route_id": "222",
+      "route_type": null,
+      "latitude": 42.218938,
+      "longitude": -70.936787,
+      "bearing": 349,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "dLF 0953",
+      "route_id": "714",
+      "route_type": null,
+      "latitude": 42.303088,
+      "longitude": -70.883967,
+      "bearing": 161,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1975",
+      "route_id": "87",
+      "route_type": null,
+      "latitude": 42.382,
+      "longitude": -71.10181,
+      "bearing": 315,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "2033",
+      "route_id": "CR-Providence",
+      "route_type": null,
+      "latitude": 42.161888122558594,
+      "longitude": -71.15377044677734,
+      "bearing": null,
+      "speed": 2.7,
+      "status": null
+    },
+    {
+      "id": "y1875",
+      "route_id": "57",
+      "route_type": null,
+      "latitude": 42.355782,
+      "longitude": -71.1868,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1957",
+      "route_id": "350",
+      "route_type": null,
+      "latitude": 42.4297,
+      "longitude": -71.15342,
+      "bearing": 180,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "G-10082",
+      "route_id": "Green-D",
+      "route_type": null,
+      "latitude": 42.33572,
+      "longitude": -71.14453,
+      "bearing": 270,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1303",
+      "route_id": "743",
+      "route_type": null,
+      "latitude": 42.34717,
+      "longitude": -71.039,
+      "bearing": 270,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y3117",
+      "route_id": "441",
+      "route_type": null,
+      "latitude": 42.41305,
+      "longitude": -70.99204,
+      "bearing": 45,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1889",
+      "route_id": "22",
+      "route_type": null,
+      "latitude": 42.33652,
+      "longitude": -71.08866,
+      "bearing": 270,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1850",
+      "route_id": "66",
+      "route_type": null,
+      "latitude": 42.32901,
+      "longitude": -71.08395,
+      "bearing": 180,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2012",
+      "route_id": "101",
+      "route_type": null,
+      "latitude": 42.417876,
+      "longitude": -71.10999,
+      "bearing": 23,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2094",
+      "route_id": "95",
+      "route_type": null,
+      "latitude": 42.415081,
+      "longitude": -71.152176,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y3119",
+      "route_id": "455",
+      "route_type": null,
+      "latitude": 42.448751,
+      "longitude": -70.981444,
+      "bearing": 217,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1321",
+      "route_id": "742",
+      "route_type": null,
+      "latitude": 42.34714,
+      "longitude": -71.03846,
+      "bearing": 90,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "B-548CECF6",
+      "route_id": "Blue",
+      "route_type": null,
+      "latitude": 42.41352,
+      "longitude": -70.99167,
+      "bearing": 200,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "O-548CED50",
+      "route_id": "Orange",
+      "route_type": null,
+      "latitude": 42.36026,
+      "longitude": -71.05772,
+      "bearing": 175,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "G-10061",
+      "route_id": "Green-B",
+      "route_type": null,
+      "latitude": 42.33847,
+      "longitude": -71.15282,
+      "bearing": 225,
+      "speed": 6.2,
+      "status": null
+    },
+    {
+      "id": "y2028",
+      "route_id": "100",
+      "route_type": null,
+      "latitude": 42.402541,
+      "longitude": -71.075839,
+      "bearing": 90,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2102",
+      "route_id": "70",
+      "route_type": null,
+      "latitude": 42.36322,
+      "longitude": -71.133606,
+      "bearing": 85,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1614",
+      "route_id": "32",
+      "route_type": null,
+      "latitude": 42.23749,
+      "longitude": -71.13264,
+      "bearing": 180,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "G-10049",
+      "route_id": "Green-B",
+      "route_type": null,
+      "latitude": 42.34065,
+      "longitude": -71.15089,
+      "bearing": 45,
+      "speed": 5.5,
+      "status": null
+    },
+    {
+      "id": "y3152",
+      "route_id": "104",
+      "route_type": null,
+      "latitude": 42.394684,
+      "longitude": -71.039477,
+      "bearing": 301,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1798",
+      "route_id": "47",
+      "route_type": null,
+      "latitude": 42.332151,
+      "longitude": -71.08165,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "R-548CE5B6",
+      "route_id": "Red",
+      "route_type": null,
+      "latitude": 42.36316,
+      "longitude": -71.09416,
+      "bearing": 275,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1948",
+      "route_id": "93",
+      "route_type": null,
+      "latitude": 42.37317,
+      "longitude": -71.06082,
+      "bearing": 225,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1337",
+      "route_id": "741",
+      "route_type": null,
+      "latitude": 42.347411,
+      "longitude": -71.039243,
+      "bearing": 289,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y3151",
+      "route_id": "73",
+      "route_type": null,
+      "latitude": 42.37277,
+      "longitude": -71.12236,
+      "bearing": 0,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "G-10010",
+      "route_id": "Green-E",
+      "route_type": null,
+      "latitude": 42.40839,
+      "longitude": -71.1173,
+      "bearing": 151,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2078",
+      "route_id": "70",
+      "route_type": null,
+      "latitude": 42.365222,
+      "longitude": -71.183736,
+      "bearing": 257,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y3108",
+      "route_id": "429",
+      "route_type": null,
+      "latitude": 42.474518,
+      "longitude": -70.995978,
+      "bearing": 210,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "G-10062",
+      "route_id": "Mattapan",
+      "route_type": null,
+      "latitude": 42.26756,
+      "longitude": -71.09225,
+      "bearing": 90,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1830",
+      "route_id": "65",
+      "route_type": null,
+      "latitude": 42.33626,
+      "longitude": -71.09014,
+      "bearing": 45,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "1852",
+      "route_id": "CR-Worcester",
+      "route_type": null,
+      "latitude": 42.26304626464844,
+      "longitude": -71.78619384765625,
+      "bearing": null,
+      "speed": 7.2,
+      "status": null
+    },
+    {
+      "id": "y2056",
+      "route_id": "109",
+      "route_type": null,
+      "latitude": 42.37269,
+      "longitude": -71.12315,
+      "bearing": 315,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1908",
+      "route_id": "23",
+      "route_type": null,
+      "latitude": 42.32885,
+      "longitude": -71.084195,
+      "bearing": 204,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2112",
+      "route_id": "78",
+      "route_type": null,
+      "latitude": 42.37535,
+      "longitude": -71.11899,
+      "bearing": 0,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "G-10050",
+      "route_id": "Green-D",
+      "route_type": null,
+      "latitude": 42.36768,
+      "longitude": -71.06968,
+      "bearing": 125,
+      "speed": 10.0,
+      "status": null
+    },
+    {
+      "id": "G-10015",
+      "route_id": "Green-D",
+      "route_type": null,
+      "latitude": 42.37695,
+      "longitude": -71.09396,
+      "bearing": 120,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1977",
+      "route_id": "70",
+      "route_type": null,
+      "latitude": 42.361732,
+      "longitude": -71.145484,
+      "bearing": 270,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y0890",
+      "route_id": "226",
+      "route_type": null,
+      "latitude": 42.206991,
+      "longitude": -71.0013184,
+      "bearing": 180,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1807",
+      "route_id": "8",
+      "route_type": null,
+      "latitude": 42.349034,
+      "longitude": -71.095716,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y3113",
+      "route_id": "116",
+      "route_type": null,
+      "latitude": 42.41845,
+      "longitude": -70.99109,
+      "bearing": 0,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1709",
+      "route_id": "31",
+      "route_type": null,
+      "latitude": 42.30017,
+      "longitude": -71.1136,
+      "bearing": 225,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1608",
+      "route_id": "31",
+      "route_type": null,
+      "latitude": 42.26736,
+      "longitude": -71.09211,
+      "bearing": 270,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2085",
+      "route_id": "110",
+      "route_type": null,
+      "latitude": 42.40248,
+      "longitude": -71.07629,
+      "bearing": 135,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1900",
+      "route_id": "17",
+      "route_type": null,
+      "latitude": 42.319841,
+      "longitude": -71.062356,
+      "bearing": 44,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2041",
+      "route_id": "62",
+      "route_type": null,
+      "latitude": 42.415573,
+      "longitude": -71.180355,
+      "bearing": 21,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "G-10103",
+      "route_id": "Green-B",
+      "route_type": null,
+      "latitude": 42.34814,
+      "longitude": -71.09222,
+      "bearing": 130,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1606",
+      "route_id": "42",
+      "route_type": null,
+      "latitude": 42.31877,
+      "longitude": -71.09537,
+      "bearing": 45,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "B-548CECE8",
+      "route_id": "Blue",
+      "route_type": null,
+      "latitude": 42.36409,
+      "longitude": -71.04414,
+      "bearing": 215,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1680",
+      "route_id": "16",
+      "route_type": null,
+      "latitude": 42.312873,
+      "longitude": -71.068446,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "R-548CE691",
+      "route_id": "Red",
+      "route_type": null,
+      "latitude": 42.35252,
+      "longitude": -71.05533,
+      "bearing": 130,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "O-548CECFE",
+      "route_id": "Orange",
+      "route_type": null,
+      "latitude": 42.43772,
+      "longitude": -71.0708,
+      "bearing": 185,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "G-10029",
+      "route_id": "Green-C",
+      "route_type": null,
+      "latitude": 42.34996,
+      "longitude": -71.07792,
+      "bearing": 240,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y0815",
+      "route_id": "236",
+      "route_type": null,
+      "latitude": 42.239316,
+      "longitude": -71.006491,
+      "bearing": 330,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1866",
+      "route_id": "23",
+      "route_type": null,
+      "latitude": 42.32865,
+      "longitude": -71.08357,
+      "bearing": 90,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "dLF 950",
+      "route_id": "716",
+      "route_type": null,
+      "latitude": 42.184283,
+      "longitude": -71.123563,
+      "bearing": 39,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y3134",
+      "route_id": "94",
+      "route_type": null,
+      "latitude": 42.41187,
+      "longitude": -71.12228,
+      "bearing": 135,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1729",
+      "route_id": "65",
+      "route_type": null,
+      "latitude": 42.33495,
+      "longitude": -71.12412,
+      "bearing": 90,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1829",
+      "route_id": "8",
+      "route_type": null,
+      "latitude": 42.339871,
+      "longitude": -71.06913,
       "bearing": 191,
       "speed": null,
       "status": null
     },
     {
-      "id": "ynk346",
-      "route_id": "Shuttle-Generic",
+      "id": "y1920",
+      "route_id": "23",
       "route_type": null,
-      "latitude": 42.338558,
-      "longitude": -71.044214,
+      "latitude": 42.299213,
+      "longitude": -71.073536,
       "bearing": null,
       "speed": null,
       "status": null
     },
     {
-      "id": "ynk240",
-      "route_id": "Shuttle-Generic",
+      "id": "y1905",
+      "route_id": "1",
       "route_type": null,
-      "latitude": 42.337946,
-      "longitude": -71.036191,
+      "latitude": 42.364939,
+      "longitude": -71.102836,
+      "bearing": 314,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1269",
+      "route_id": "28",
+      "route_type": null,
+      "latitude": 42.33693,
+      "longitude": -71.0888,
+      "bearing": 180,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "G-10013",
+      "route_id": "Green-B",
+      "route_type": null,
+      "latitude": 42.35986,
+      "longitude": -71.05891,
+      "bearing": 215,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1987",
+      "route_id": "70",
+      "route_type": null,
+      "latitude": 42.37446,
+      "longitude": -71.23586,
+      "bearing": 90,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2109",
+      "route_id": "111",
+      "route_type": null,
+      "latitude": 42.370337,
+      "longitude": -71.061022,
+      "bearing": 140,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1667",
+      "route_id": "31",
+      "route_type": null,
+      "latitude": 42.279408,
+      "longitude": -71.09294,
       "bearing": null,
       "speed": null,
       "status": null
     },
     {
-      "id": "G-10046",
+      "id": "B-548CEE17",
+      "route_id": "Blue",
+      "route_type": null,
+      "latitude": 42.36382,
+      "longitude": -71.04406,
+      "bearing": 40,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1831",
+      "route_id": "43",
+      "route_type": null,
+      "latitude": 42.353486,
+      "longitude": -71.067887,
+      "bearing": 340,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "G-10057",
       "route_id": "Green-E",
       "route_type": null,
-      "latitude": 42.37604,
-      "longitude": -71.08343,
-      "bearing": 145,
+      "latitude": 42.40774,
+      "longitude": -71.11691,
+      "bearing": 151,
+      "speed": 3.7,
+      "status": null
+    },
+    {
+      "id": "y1745",
+      "route_id": "11",
+      "route_type": null,
+      "latitude": 42.338166,
+      "longitude": -71.056827,
+      "bearing": 306,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "G-10005",
+      "route_id": "Green-C",
+      "route_type": null,
+      "latitude": 42.3372,
+      "longitude": -71.14441,
+      "bearing": 45,
+      "speed": 4.4,
+      "status": null
+    },
+    {
+      "id": "dLF 951",
+      "route_id": "716",
+      "route_type": null,
+      "latitude": 42.267771,
+      "longitude": -71.092142,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "1860",
+      "route_id": "CR-Fairmount",
+      "route_type": null,
+      "latitude": 42.34798049926758,
+      "longitude": -71.05658721923828,
+      "bearing": null,
+      "speed": 4.5,
+      "status": null
+    },
+    {
+      "id": "y1331",
+      "route_id": "741",
+      "route_type": null,
+      "latitude": 42.369476,
+      "longitude": -71.02689,
+      "bearing": 261,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1864",
+      "route_id": "66",
+      "route_type": null,
+      "latitude": 42.331401,
+      "longitude": -71.094002,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "1869",
+      "route_id": "CR-NewBedford",
+      "route_type": null,
+      "latitude": 41.64461135864258,
+      "longitude": -70.92521667480469,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "dLF 0952",
+      "route_id": "714",
+      "route_type": null,
+      "latitude": 42.292947,
+      "longitude": -70.8798,
+      "bearing": 343,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "G-10135",
+      "route_id": "Green-D",
+      "route_type": null,
+      "latitude": 42.33111,
+      "longitude": -71.15599,
+      "bearing": 45,
+      "speed": 17.9,
+      "status": null
+    },
+    {
+      "id": "y1727",
+      "route_id": "1",
+      "route_type": null,
+      "latitude": 42.37314,
+      "longitude": -71.11771,
+      "bearing": 270,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1256",
+      "route_id": "28",
+      "route_type": null,
+      "latitude": 42.27819,
+      "longitude": -71.09333,
+      "bearing": 0,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1679",
+      "route_id": "30",
+      "route_type": null,
+      "latitude": 42.286659,
+      "longitude": -71.127765,
+      "bearing": 41,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "2027",
+      "route_id": "CR-Providence",
+      "route_type": null,
+      "latitude": 42.253170013427734,
+      "longitude": -71.12650299072266,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2001",
+      "route_id": "64",
+      "route_type": null,
+      "latitude": 42.356555,
+      "longitude": -71.141819,
+      "bearing": 96,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1808",
+      "route_id": "66",
+      "route_type": null,
+      "latitude": 42.3686408996582,
+      "longitude": -71.12348937988281,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "G-10077",
+      "route_id": "Green-D",
+      "route_type": null,
+      "latitude": 42.32777,
+      "longitude": -71.23326,
+      "bearing": 315,
+      "speed": 16.2,
+      "status": null
+    },
+    {
+      "id": "y1612",
+      "route_id": "16",
+      "route_type": null,
+      "latitude": 42.30318,
+      "longitude": -71.08584,
+      "bearing": 225,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "G-10081",
+      "route_id": "Green-C",
+      "route_type": null,
+      "latitude": 42.35929,
+      "longitude": -71.05951,
+      "bearing": 215,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "O-548CDA82",
+      "route_id": "Orange",
+      "route_type": null,
+      "latitude": 42.33483,
+      "longitude": -71.09157,
+      "bearing": 220,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1958",
+      "route_id": "96",
+      "route_type": null,
+      "latitude": 42.387334,
+      "longitude": -71.11909,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "R-548CECEE",
+      "route_id": "Red",
+      "route_type": null,
+      "latitude": 42.37529,
+      "longitude": -71.11887,
+      "bearing": 185,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1814",
+      "route_id": "66",
+      "route_type": null,
+      "latitude": 42.37751770019531,
+      "longitude": -71.1200942993164,
+      "bearing": 180,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1253",
+      "route_id": "39",
+      "route_type": null,
+      "latitude": 42.334069,
+      "longitude": -71.104865,
+      "bearing": 76,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y3340",
+      "route_id": "450",
+      "route_type": null,
+      "latitude": 42.47762,
+      "longitude": -70.94848,
+      "bearing": 45,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1270",
+      "route_id": "28",
+      "route_type": null,
+      "latitude": 42.32357,
+      "longitude": -71.08254,
+      "bearing": 0,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1737",
+      "route_id": "9",
+      "route_type": null,
+      "latitude": 42.34721,
+      "longitude": -71.07959,
+      "bearing": 225,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "G-10128",
+      "route_id": "Green-C",
+      "route_type": null,
+      "latitude": 42.34896,
+      "longitude": -71.09402,
+      "bearing": 85,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y0818",
+      "route_id": "225",
+      "route_type": null,
+      "latitude": 42.2161285,
+      "longitude": -70.9632924,
+      "bearing": 315,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y0805",
+      "route_id": "Shuttle-Generic",
+      "route_type": null,
+      "latitude": 42.233893,
+      "longitude": -71.007496,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1823",
+      "route_id": "45",
+      "route_type": null,
+      "latitude": 42.302168,
+      "longitude": -71.086065,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "1814",
+      "route_id": "CR-Kingston",
+      "route_type": null,
+      "latitude": 42.27367401123047,
+      "longitude": -71.02812957763672,
+      "bearing": null,
+      "speed": 26.4,
+      "status": null
+    },
+    {
+      "id": "y2026",
+      "route_id": "111",
+      "route_type": null,
+      "latitude": 42.407198,
+      "longitude": -71.029458,
+      "bearing": 159,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2032",
+      "route_id": "109",
+      "route_type": null,
+      "latitude": 42.382325,
+      "longitude": -71.078989,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1989",
+      "route_id": "70",
+      "route_type": null,
+      "latitude": 42.36528,
+      "longitude": -71.10442,
+      "bearing": 90,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1223",
+      "route_id": "749",
+      "route_type": null,
+      "latitude": 42.346443,
+      "longitude": -71.0645,
+      "bearing": 14,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1742",
+      "route_id": "55",
+      "route_type": null,
+      "latitude": 42.34943,
+      "longitude": -71.07667,
+      "bearing": 270,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "B-548CECE9",
+      "route_id": "Blue",
+      "route_type": null,
+      "latitude": 42.38867,
+      "longitude": -70.99973,
+      "bearing": 230,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "G-10139",
+      "route_id": "Green-E",
+      "route_type": null,
+      "latitude": 42.39434,
+      "longitude": -71.10677,
+      "bearing": 331,
+      "speed": 4.4,
+      "status": null
+    },
+    {
+      "id": "y0767",
+      "route_id": "216",
+      "route_type": null,
+      "latitude": 42.255622,
+      "longitude": -70.996578,
+      "bearing": 12,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1834",
+      "route_id": "10",
+      "route_type": null,
+      "latitude": 42.336804,
+      "longitude": -71.072945,
+      "bearing": 226,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "G-10033",
+      "route_id": "Green-C",
+      "route_type": null,
+      "latitude": 42.34898,
+      "longitude": -71.09414,
+      "bearing": 275,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1613",
+      "route_id": "34E",
+      "route_type": null,
+      "latitude": 42.24994,
+      "longitude": -71.17172,
+      "bearing": 180,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "G-10054",
+      "route_id": "Green-E",
+      "route_type": null,
+      "latitude": 42.40839,
+      "longitude": -71.1173,
+      "bearing": 151,
+      "speed": 5.4,
+      "status": null
+    },
+    {
+      "id": "O-548CECEB",
+      "route_id": "Orange",
+      "route_type": null,
+      "latitude": 42.39473,
+      "longitude": -71.07761,
+      "bearing": 175,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y3337",
+      "route_id": "455",
+      "route_type": null,
+      "latitude": 42.44913,
+      "longitude": -70.98086,
+      "bearing": 45,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2047",
+      "route_id": "86",
+      "route_type": null,
+      "latitude": 42.361228,
+      "longitude": -71.145872,
+      "bearing": 27,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y3126",
+      "route_id": "442",
+      "route_type": null,
+      "latitude": 42.47554,
+      "longitude": -70.89311,
+      "bearing": 45,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2065",
+      "route_id": "62",
+      "route_type": null,
+      "latitude": 42.466703,
+      "longitude": -71.242512,
+      "bearing": 186,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "G-10092",
+      "route_id": "Green-B",
+      "route_type": null,
+      "latitude": 42.34018,
+      "longitude": -71.16709,
+      "bearing": 135,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1925",
+      "route_id": "110",
+      "route_type": null,
+      "latitude": 42.410444,
+      "longitude": -71.013937,
+      "bearing": 112,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "G-10042",
+      "route_id": "Green-B",
+      "route_type": null,
+      "latitude": 42.3517,
+      "longitude": -71.1253,
+      "bearing": 45,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1693",
+      "route_id": "16",
+      "route_type": null,
+      "latitude": 42.32599,
+      "longitude": -71.06266,
+      "bearing": 90,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "1802",
+      "route_id": "CR-Newburyport",
+      "route_type": null,
+      "latitude": 42.3669548034668,
+      "longitude": -71.06285858154297,
+      "bearing": null,
+      "speed": 3.1,
+      "status": null
+    },
+    {
+      "id": "G-10142",
+      "route_id": "Green-D",
+      "route_type": null,
+      "latitude": 42.37548,
+      "longitude": -71.08622,
+      "bearing": 305,
+      "speed": 4.7,
+      "status": null
+    },
+    {
+      "id": "G-10095",
+      "route_id": "Green-D",
+      "route_type": null,
+      "latitude": 42.35631,
+      "longitude": -71.06277,
+      "bearing": 210,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1604",
+      "route_id": "21",
+      "route_type": null,
+      "latitude": 42.287747,
+      "longitude": -71.094054,
+      "bearing": 92,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "R-548CECEF",
+      "route_id": "Red",
+      "route_type": null,
+      "latitude": 42.39601,
+      "longitude": -71.14006,
+      "bearing": 85,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1616",
+      "route_id": "41",
+      "route_type": null,
+      "latitude": 42.322546,
+      "longitude": -71.107063,
+      "bearing": 79,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "G-10072",
+      "route_id": "Green-E",
+      "route_type": null,
+      "latitude": 42.35301,
+      "longitude": -71.06454,
+      "bearing": 20,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y0806",
+      "route_id": "220",
+      "route_type": null,
+      "latitude": 42.2336278,
+      "longitude": -71.0075562,
+      "bearing": 90,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "G-10084",
+      "route_id": "Green-D",
+      "route_type": null,
+      "latitude": 42.33666,
+      "longitude": -71.25081,
+      "bearing": 135,
+      "speed": 4.1,
+      "status": null
+    },
+    {
+      "id": "R-548CE887",
+      "route_id": "Red",
+      "route_type": null,
+      "latitude": 42.39621,
+      "longitude": -71.14054,
+      "bearing": 85,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1708",
+      "route_id": "32",
+      "route_type": null,
+      "latitude": 42.30064,
+      "longitude": -71.11349,
+      "bearing": 225,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1946",
+      "route_id": "90",
+      "route_type": null,
+      "latitude": 42.39537,
+      "longitude": -71.11967,
+      "bearing": 315,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "O-548CED00",
+      "route_id": "Orange",
+      "route_type": null,
+      "latitude": 42.3925,
+      "longitude": -71.07715,
+      "bearing": 355,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1650",
+      "route_id": "34E",
+      "route_type": null,
+      "latitude": 42.27825,
+      "longitude": -71.13704,
+      "bearing": 45,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2117",
+      "route_id": "61",
+      "route_type": null,
+      "latitude": 42.41068,
+      "longitude": -71.23385,
+      "bearing": 0,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "1822",
+      "route_id": "CR-Lowell",
+      "route_type": null,
+      "latitude": 42.42151641845703,
+      "longitude": -71.1329574584961,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y3005",
+      "route_id": "713",
+      "route_type": null,
+      "latitude": 42.35613,
+      "longitude": -70.968891,
+      "bearing": 127,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "1807",
+      "route_id": "CR-Newburyport",
+      "route_type": null,
+      "latitude": 42.7379035949707,
+      "longitude": -70.86197662353516,
+      "bearing": null,
+      "speed": 25.5,
+      "status": null
+    },
+    {
+      "id": "y3130",
+      "route_id": "111",
+      "route_type": null,
+      "latitude": 42.389216,
+      "longitude": -71.039996,
+      "bearing": 71,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "O-548CE38B",
+      "route_id": "Orange",
+      "route_type": null,
+      "latitude": 42.31184,
+      "longitude": -71.1067,
+      "bearing": 25,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2062",
+      "route_id": "87",
+      "route_type": null,
+      "latitude": 42.37737,
+      "longitude": -71.08947,
+      "bearing": 135,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "G-10124",
+      "route_id": "Green-E",
+      "route_type": null,
+      "latitude": 42.35188,
+      "longitude": -71.07085,
+      "bearing": 240,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1306",
+      "route_id": "742",
+      "route_type": null,
+      "latitude": 42.348139,
+      "longitude": -71.042196,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1921",
+      "route_id": "66",
+      "route_type": null,
+      "latitude": 42.338395,
+      "longitude": -71.065031,
+      "bearing": 205,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2046",
+      "route_id": "99",
+      "route_type": null,
+      "latitude": 42.40248,
+      "longitude": -71.07606,
+      "bearing": 90,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2082",
+      "route_id": "109",
+      "route_type": null,
+      "latitude": 42.378604,
+      "longitude": -71.105332,
+      "bearing": 69,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2019",
+      "route_id": "80",
+      "route_type": null,
+      "latitude": 42.386657,
+      "longitude": -71.090155,
+      "bearing": 53,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1617",
+      "route_id": "35",
+      "route_type": null,
+      "latitude": 42.253618,
+      "longitude": -71.170558,
+      "bearing": 10,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "1817",
+      "route_id": "CR-Worcester",
+      "route_type": null,
+      "latitude": 42.35061264038086,
+      "longitude": -71.11116027832031,
+      "bearing": null,
+      "speed": 15.6,
+      "status": null
+    },
+    {
+      "id": "y1266",
+      "route_id": "39",
+      "route_type": null,
+      "latitude": 42.346627,
+      "longitude": -71.080283,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2048",
+      "route_id": "77",
+      "route_type": null,
+      "latitude": 42.424273,
+      "longitude": -71.182696,
+      "bearing": 95,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1833",
+      "route_id": "15",
+      "route_type": null,
+      "latitude": 42.33272933959961,
+      "longitude": -71.0927963256836,
+      "bearing": 234,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1338",
+      "route_id": "741",
+      "route_type": null,
+      "latitude": 42.338334,
+      "longitude": -71.058061,
+      "bearing": 222,
       "speed": null,
       "status": null
     },
@@ -604,12 +3747,652 @@
       "status": null
     },
     {
-      "id": "y1887",
+      "id": "y1251",
       "route_id": "28",
       "route_type": null,
-      "latitude": 42.284678,
-      "longitude": -71.091288,
-      "bearing": 12,
+      "latitude": 42.329476,
+      "longitude": -71.083476,
+      "bearing": 303,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1873",
+      "route_id": "23",
+      "route_type": null,
+      "latitude": 42.34130859375,
+      "longitude": -71.05810546875,
+      "bearing": 90,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "B-548CED61",
+      "route_id": "Blue",
+      "route_type": null,
+      "latitude": 42.4135,
+      "longitude": -70.99162,
+      "bearing": 20,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1940",
+      "route_id": "70",
+      "route_type": null,
+      "latitude": 42.38143,
+      "longitude": -71.262,
+      "bearing": 225,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1778",
+      "route_id": "1",
+      "route_type": null,
+      "latitude": 42.329891204833984,
+      "longitude": -71.08392333984375,
+      "bearing": 135,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1827",
+      "route_id": "15",
+      "route_type": null,
+      "latitude": 42.316925048828125,
+      "longitude": -71.06534576416016,
+      "bearing": 45,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2015",
+      "route_id": "73",
+      "route_type": null,
+      "latitude": 42.382804,
+      "longitude": -71.077446,
+      "bearing": 248,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1911",
+      "route_id": "1",
+      "route_type": null,
+      "latitude": 42.36874,
+      "longitude": -71.1097,
+      "bearing": 119,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2066",
+      "route_id": "88",
+      "route_type": null,
+      "latitude": 42.401215,
+      "longitude": -71.12624,
+      "bearing": 163,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "Rita",
+      "route_id": "Boat-F4",
+      "route_type": null,
+      "latitude": 42.35945510864258,
+      "longitude": -71.05036163330078,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "G-10020",
+      "route_id": "Green-E",
+      "route_type": null,
+      "latitude": 42.32825,
+      "longitude": -71.11032,
+      "bearing": 45,
+      "speed": 2.8,
+      "status": null
+    },
+    {
+      "id": "y1767",
+      "route_id": "57",
+      "route_type": null,
+      "latitude": 42.35325,
+      "longitude": -71.1346,
+      "bearing": 90,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "G-10070",
+      "route_id": "Green-C",
+      "route_type": null,
+      "latitude": 42.33625,
+      "longitude": -71.14902,
+      "bearing": 225,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "1812",
+      "route_id": "CR-Fitchburg",
+      "route_type": null,
+      "latitude": 42.39600372314453,
+      "longitude": -71.17430877685547,
+      "bearing": 269,
+      "speed": 8.0,
+      "status": null
+    },
+    {
+      "id": "R-548CE8AC",
+      "route_id": "Red",
+      "route_type": null,
+      "latitude": 42.30002,
+      "longitude": -71.06183,
+      "bearing": 260,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1286",
+      "route_id": "749",
+      "route_type": null,
+      "latitude": 42.33677,
+      "longitude": -71.076813,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1260",
+      "route_id": "39",
+      "route_type": null,
+      "latitude": 42.347718,
+      "longitude": -71.074146,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1862",
+      "route_id": "9",
+      "route_type": null,
+      "latitude": 42.33854,
+      "longitude": -71.03201,
+      "bearing": 90,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2080",
+      "route_id": "109",
+      "route_type": null,
+      "latitude": 42.37944,
+      "longitude": -71.098855,
+      "bearing": 260,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "1719",
+      "route_id": "CR-Fitchburg",
+      "route_type": null,
+      "latitude": 42.58047866821289,
+      "longitude": -71.82532501220703,
+      "bearing": null,
+      "speed": 11.2,
+      "status": null
+    },
+    {
+      "id": "y1712",
+      "route_id": "41",
+      "route_type": null,
+      "latitude": 42.32051,
+      "longitude": -71.07162,
+      "bearing": 315,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2077",
+      "route_id": "91",
+      "route_type": null,
+      "latitude": 42.376889,
+      "longitude": -71.095637,
+      "bearing": 27,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1682",
+      "route_id": "32",
+      "route_type": null,
+      "latitude": 42.253762,
+      "longitude": -71.12447,
+      "bearing": 45,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1872",
+      "route_id": "47",
+      "route_type": null,
+      "latitude": 42.339816,
+      "longitude": -71.100068,
+      "bearing": 132,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "B-548CECE7",
+      "route_id": "Blue",
+      "route_type": null,
+      "latitude": 42.36117,
+      "longitude": -71.06237,
+      "bearing": 105,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1998",
+      "route_id": "73",
+      "route_type": null,
+      "latitude": 42.37354,
+      "longitude": -71.12342,
+      "bearing": 135,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "R-548CE9B3",
+      "route_id": "Red",
+      "route_type": null,
+      "latitude": 42.30663,
+      "longitude": -71.0546,
+      "bearing": 10,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1826",
+      "route_id": "9",
+      "route_type": null,
+      "latitude": 42.34122,
+      "longitude": -71.05813,
+      "bearing": 90,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1991",
+      "route_id": "108",
+      "route_type": null,
+      "latitude": 42.431193,
+      "longitude": -71.055405,
+      "bearing": 266,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1916",
+      "route_id": "57",
+      "route_type": null,
+      "latitude": 42.348992,
+      "longitude": -71.151305,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1887",
+      "route_id": "45",
+      "route_type": null,
+      "latitude": 42.335459,
+      "longitude": -71.090047,
+      "bearing": 210,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1992",
+      "route_id": "112",
+      "route_type": null,
+      "latitude": 42.396729,
+      "longitude": -71.039922,
+      "bearing": 317,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2018",
+      "route_id": "104",
+      "route_type": null,
+      "latitude": 42.387718,
+      "longitude": -71.023827,
+      "bearing": 90,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y0766",
+      "route_id": "220",
+      "route_type": null,
+      "latitude": 42.252756,
+      "longitude": -70.893182,
+      "bearing": 330,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "G-10096",
+      "route_id": "Green-D",
+      "route_type": null,
+      "latitude": 42.35157,
+      "longitude": -71.07167,
+      "bearing": 60,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y3135",
+      "route_id": "77",
+      "route_type": null,
+      "latitude": 42.390574,
+      "longitude": -71.121473,
+      "bearing": 301,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1336",
+      "route_id": "741",
+      "route_type": null,
+      "latitude": 42.350925,
+      "longitude": -71.056089,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1847",
+      "route_id": "22",
+      "route_type": null,
+      "latitude": 42.290113,
+      "longitude": -71.070516,
+      "bearing": 274,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "R-548CEBFE",
+      "route_id": "Red",
+      "route_type": null,
+      "latitude": 42.3617,
+      "longitude": -71.0776,
+      "bearing": 95,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1683",
+      "route_id": "35",
+      "route_type": null,
+      "latitude": 42.299353,
+      "longitude": -71.114512,
+      "bearing": 33,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "R-548CE341",
+      "route_id": "Red",
+      "route_type": null,
+      "latitude": 42.20749,
+      "longitude": -71.00173,
+      "bearing": 10,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1749",
+      "route_id": "1",
+      "route_type": null,
+      "latitude": 42.33932,
+      "longitude": -71.08811,
+      "bearing": 135,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1264",
+      "route_id": "39",
+      "route_type": null,
+      "latitude": 42.30637,
+      "longitude": -71.11508,
+      "bearing": 0,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1930",
+      "route_id": "104",
+      "route_type": null,
+      "latitude": 42.41887,
+      "longitude": -71.10351,
+      "bearing": 45,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2042",
+      "route_id": "101",
+      "route_type": null,
+      "latitude": 42.418434,
+      "longitude": -71.109045,
+      "bearing": 255,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1838",
+      "route_id": "9",
+      "route_type": null,
+      "latitude": 42.33594,
+      "longitude": -71.02498,
+      "bearing": 0,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y0907",
+      "route_id": "240",
+      "route_type": null,
+      "latitude": 42.2841581,
+      "longitude": -71.0640098,
+      "bearing": 0,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "R-548CEC7C",
+      "route_id": "Red",
+      "route_type": null,
+      "latitude": 42.31602,
+      "longitude": -71.05206,
+      "bearing": 170,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2089",
+      "route_id": "77",
+      "route_type": null,
+      "latitude": 42.401,
+      "longitude": -71.13621,
+      "bearing": 135,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "ynk232",
+      "route_id": "Shuttle-Generic",
+      "route_type": null,
+      "latitude": 42.338735,
+      "longitude": -71.044681,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y3125",
+      "route_id": "119",
+      "route_type": null,
+      "latitude": 42.431075,
+      "longitude": -71.022249,
+      "bearing": 289,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "G-10026",
+      "route_id": "Mattapan",
+      "route_type": null,
+      "latitude": 42.2797,
+      "longitude": -71.06041,
+      "bearing": 315,
+      "speed": 4.4,
+      "status": null
+    },
+    {
+      "id": "y1615",
+      "route_id": "40",
+      "route_type": null,
+      "latitude": 42.27463,
+      "longitude": -71.14136,
+      "bearing": 45,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1646",
+      "route_id": "42",
+      "route_type": null,
+      "latitude": 42.30663,
+      "longitude": -71.10735,
+      "bearing": 225,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "1842",
+      "route_id": "CR-NewBedford",
+      "route_type": null,
+      "latitude": 42.350704193115234,
+      "longitude": -71.05416870117188,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1330",
+      "route_id": "741",
+      "route_type": null,
+      "latitude": 42.352707,
+      "longitude": -71.05519,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1962",
+      "route_id": "106",
+      "route_type": null,
+      "latitude": 42.403086,
+      "longitude": -71.060945,
+      "bearing": 183,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2033",
+      "route_id": "109",
+      "route_type": null,
+      "latitude": 42.43264,
+      "longitude": -71.02412,
+      "bearing": 0,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2063",
+      "route_id": "71",
+      "route_type": null,
+      "latitude": 42.37304,
+      "longitude": -71.12232,
+      "bearing": 0,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "G-10021",
+      "route_id": "Green-C",
+      "route_type": null,
+      "latitude": 42.34251,
+      "longitude": -71.11971,
+      "bearing": 45,
+      "speed": 5.8,
+      "status": null
+    },
+    {
+      "id": "y1824",
+      "route_id": "1",
+      "route_type": null,
+      "latitude": 42.32985,
+      "longitude": -71.08371,
+      "bearing": 90,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2052",
+      "route_id": "106",
+      "route_type": null,
+      "latitude": 42.425731,
+      "longitude": -71.073815,
+      "bearing": 185,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1201",
+      "route_id": "28",
+      "route_type": null,
+      "latitude": 42.282368,
+      "longitude": -71.092247,
+      "bearing": null,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y2040",
+      "route_id": "83",
+      "route_type": null,
+      "latitude": 42.36521,
+      "longitude": -71.10547,
+      "bearing": 270,
+      "speed": null,
+      "status": null
+    },
+    {
+      "id": "y1765",
+      "route_id": "59",
+      "route_type": null,
+      "latitude": 42.31186,
+      "longitude": -71.22807,
+      "bearing": 45,
       "speed": null,
       "status": null
     }
